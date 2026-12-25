@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combate — La Hora de los Faroles</title><style>
+:root{--bg:#14101f;--card:#1f1830;--txt:#f4ead5;--mut:#b8a888;--acc:#ffd23f;--acc2:#57e6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,serif;line-height:1.65}
+header.site{padding:1rem;text-align:center}header.site a{color:var(--acc);text-decoration:none;font-size:1.3rem;font-weight:bold}
+nav.top{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:0 1rem 1rem;max-width:1000px;margin:auto}
+nav.top a{color:var(--txt);text-decoration:none;background:var(--card);border:1px solid #3a2f55;border-radius:999px;padding:.35rem .8rem;font-size:.9rem}
+nav.top a.on{background:var(--acc);color:#14101f;font-weight:bold}
+main{max-width:860px;margin:auto;background:var(--card);border:1px solid #3a2f55;border-radius:12px;padding:1.5rem 2rem 2rem}
+@media(max-width:700px){main{padding:1rem;border-radius:0}}
+h1{color:var(--acc);text-align:center}h2{color:var(--acc);border-bottom:1px solid #3a2f55;padding-bottom:.3rem;margin-top:2rem}
+h3{color:var(--acc2)}a{color:var(--acc2)}blockquote{border-left:3px solid var(--acc);margin:1rem 0;padding:.5rem 1rem;color:var(--mut);background:#171126}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}th,td{border:1px solid #3a2f55;padding:.45rem .6rem;text-align:left}th{background:#171126;color:var(--acc)}
+code{background:#171126;padding:.1rem .3rem;border-radius:4px}hr{border-color:#3a2f55}
+figure{margin:1.2rem 0;text-align:center}figcaption{color:var(--mut);font-size:.9rem;margin-top:.4rem}
+svg{max-width:100%;height:auto;background:#171126;border:1px solid #3a2f55;border-radius:12px}
+.pager{display:flex;justify-content:space-between;gap:1rem;max-width:860px;margin:1rem auto 2.5rem;padding:0 .5rem}
+.pager a{background:var(--card);border:1px solid #3a2f55;border-radius:10px;padding:.6rem 1rem;color:var(--txt);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:#171126;border:1px solid #3a2f55;border-radius:12px;padding:1rem}.card a{font-size:1.05rem;font-weight:bold}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1rem 0}
+.stats span{background:#171126;border:1px solid var(--acc);border-radius:999px;padding:.35rem .9rem}
+</style></head><body>
+<header class="site"><a href="index.html">🏮 La Hora de los Faroles</a></header>
+<nav class="top"><a href="index.html">Inicio</a><a href="preparacion.html">Preparación y mesa</a><a href="ciudad.html">La ciudad se revela</a><a href="turno.html">Turno y movimiento</a><a href="combate.html" class="on">Combate</a><a href="bandas.html">Bandas y elementos</a><a href="misiones.html">Misiones y campaña</a><a href="ejemplo.html">Ejemplo y simulación</a><a href="notas.html">Notas de versión</a></nav><main><h1>Combate</h1><figure><svg viewBox="0 0 800 340" role="img" aria-label="Esquema de disparo por cartas">
+<rect x="70" y="190" width="200" height="105" fill="#2a2145"/><polygon points="64,190 170.0,156 276,190" fill="#3a2f55"/><circle cx="170" cy="174" r="8" fill="#f2c184"/><rect x="162" y="182" width="16" height="22" rx="5" fill="#57e6ff"/><circle cx="620" cy="174" r="8" fill="#f2c184"/><rect x="612" y="182" width="16" height="22" rx="5" fill="#ff8ce6"/><rect x="530" y="190" width="200" height="105" fill="#2a2145"/><polygon points="524,190 630.0,156 736,190" fill="#4a3566"/>
+<rect x="560" y="255" width="70" height="50" rx="6" fill="#3a2f55" stroke="#ffd23f" stroke-width="2"/>
+<text x="595" y="285" font-size="14" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">carta</text>
+<path d="M200 175 L545 255" stroke="#ffd23f" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="400" y="55" font-size="17" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">disparas: carta boca abajo junto a su elemento</text>
+<rect x="120" y="120" width="110" height="155" rx="10" fill="#f4ead5"/><text x="175" y="190" font-size="34" fill="#b33a3a" text-anchor="middle" font-weight="bold">J Q K</text><text x="175" y="225" font-size="15" fill="#14101f" text-anchor="middle">hiere y desaloja</text><rect x="345" y="120" width="110" height="155" rx="10" fill="#f4ead5"/><text x="400" y="190" font-size="34" fill="#8a5a2b" text-anchor="middle" font-weight="bold">8-10</text><text x="400" y="225" font-size="15" fill="#14101f" text-anchor="middle">suprime</text><rect x="570" y="120" width="110" height="155" rx="10" fill="#f4ead5"/><text x="625" y="190" font-size="34" fill="#555" text-anchor="middle" font-weight="bold">2-7</text><text x="625" y="225" font-size="15" fill="#14101f" text-anchor="middle">falla</text>
+<text x="400" y="330" font-size="15" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif">se revelan a fin de ronda · disparar cuesta cartas del duelo</text></svg><figcaption>Disparo por cartas: sin marcadores sobre las figuras.</figcaption></figure><figure><svg viewBox="0 0 800 340" role="img" aria-label="Esquema de duelo de póker">
+<rect x="300" y="200" width="220" height="100" fill="#2a2145"/><polygon points="294,200 410.0,166 526,200" fill="#4a3566"/><circle cx="360" cy="184" r="8" fill="#f2c184"/><rect x="352" y="192" width="16" height="22" rx="5" fill="#57e6ff"/><circle cx="470" cy="184" r="8" fill="#f2c184"/><rect x="462" y="192" width="16" height="22" rx="5" fill="#ff8ce6"/>
+<text x="400" y="45" font-size="18" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">duelo de póker: 3 cartas + sustituciones</text>
+<rect x="90" y="90" width="110" height="155" rx="10" fill="#f4ead5"/><text x="145" y="160" font-size="34" fill="#14101f" text-anchor="middle" font-weight="bold">A♠</text><text x="145" y="195" font-size="15" fill="#14101f" text-anchor="middle">atacante</text><rect x="230" y="90" width="110" height="155" rx="10" fill="#f4ead5"/><text x="285" y="160" font-size="34" fill="#b33a3a" text-anchor="middle" font-weight="bold">K♥</text><text x="285" y="195" font-size="15" fill="#14101f" text-anchor="middle">atacante</text>
+<rect x="470" y="90" width="110" height="155" rx="10" fill="#f4ead5"/><text x="525" y="160" font-size="34" fill="#b33a3a" text-anchor="middle" font-weight="bold">Q♦</text><text x="525" y="195" font-size="15" fill="#14101f" text-anchor="middle">defensor</text><rect x="610" y="90" width="110" height="155" rx="10" fill="#f4ead5"/><text x="665" y="160" font-size="34" fill="#14101f" text-anchor="middle" font-weight="bold">10♣</text><text x="665" y="195" font-size="15" fill="#14101f" text-anchor="middle">defensor</text>
+<text x="400" y="285" font-size="16" fill="#57e6ff" text-anchor="middle" font-family="Georgia,serif">defensor roba 1 y descarta 1</text>
+<text x="400" y="315" font-size="15" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif">salvo que entres con cadena acrobática</text></svg><figcaption>Duelo de póker con ventaja sutil del defensor.</figcaption></figure><figure><svg viewBox="0 0 800 330" role="img" aria-label="Esquema de daño que desaloja">
+<rect x="320" y="180" width="180" height="115" fill="#2a2145"/><polygon points="314,180 410.0,146 506,180" fill="#4a3566"/><circle cx="410" cy="164" r="8" fill="#f2c184"/><rect x="402" y="172" width="16" height="22" rx="5" fill="#ff8ce6"/>
+<circle cx="170" cy="214" r="8" fill="#f2c184"/><rect x="162" y="222" width="16" height="22" rx="5" fill="#57e6ff"/><circle cx="650" cy="214" r="8" fill="#f2c184"/><rect x="642" y="222" width="16" height="22" rx="5" fill="#57e6ff"/><circle cx="410" cy="64" r="8" fill="#f2c184"/><rect x="402" y="72" width="16" height="22" rx="5" fill="#57e6ff"/>
+<path d="M410 205 L410 285" stroke="#ffd23f" stroke-width="4" stroke-dasharray="9 7"/>
+<text x="410" y="318" font-size="16" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">retrocede a elemento peor o baja nivel</text>
+<text x="170" y="285" font-size="14" fill="#57e6ff" text-anchor="middle" font-family="Georgia,serif">enemigo</text><text x="650" y="285" font-size="14" fill="#57e6ff" text-anchor="middle" font-family="Georgia,serif">enemigo</text><text x="410" y="45" font-size="14" fill="#57e6ff" text-anchor="middle" font-family="Georgia,serif">enemigo</text>
+<text x="400" y="20" font-size="17" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">el daño desaloja: rodear es la forma de matar</text></svg><figcaption>Pagar el daño con terreno; sin retirada válida, se pierde figura.</figcaption></figure><h2>8. Disparo: cartas, sin marcadores</h2><p>Disparar acompaña a la acción: cada vez que una unidad gasta 1 PA, puede además disparar una vez, antes o después de la acción, a elección del jugador activo. No se tira ningún dado ni se pone ningún marcador: <strong>colocas una carta de tu mano boca abajo junto al elemento del objetivo</strong>. La carta es la bala en el aire: todo el mundo ve que ahí ha habido fuego, nadie sabe si era de fogueo.</p>
+<ul>
+<li>Solo se puede disparar a unidades <strong>en luz, Expuestas o llevando un objetivo</strong>.</li>
+<li><strong>A través de niebla:</strong> si el objetivo está iluminado, lo ves brillar en la niebla y puedes dispararle aunque haya niebla entre medias, pero tu <strong>fogonazo te deja Expuesto</strong> hasta el final de la ronda y te pueden devolver el disparo. Disparar desde la oscuridad a la luz es posible, pero es anunciar dónde estás: a veces es mejor no disparar, y esa duda es la decisión.</li>
+<li><strong>Cobertura:</strong> si el objetivo está en un nivel con cobertura o tras un elemento menor, su jugador puede, <strong>una vez por ronda y elemento, descartar sin mirar</strong> una carta puesta junto a ese elemento. Nadie dispara una figura contra cobertura si puede evitarlo: la cobertura no anula el disparo, obliga a gastar cartas malas o a buscar otro ángulo. Quien dispara <strong>a la luz</strong> (<a href="turno.html">§7</a>) ignora la cobertura: su carta no puede descartarse así.</li>
+<li>Un mismo objetivo no puede recibir más de <strong>1 carta del mismo tirador por activación</strong>. Las cartas puestas se quedan aunque el objetivo se mueva a la oscuridad: ya le han disparado. Si el objetivo abandona el elemento, la carta le sigue junto a su nuevo elemento.</li>
+<li><strong>Disparar cuesta mano.</strong> Las cartas son la única moneda del juego: la misma mano sirve para disparar, sustituir en duelos e interrumpir. Cada disparo es una carta que no tendrás para el duelo. Volcar cartas bajas para deshacerte de ellas es legítimo, pero casi siempre es fuego de fogueo (ver resolución).</li>
+</ul>
+<p><strong>Resolución al final de la ronda.</strong> Se revelan todas las cartas puestas, elemento a elemento:</p>
+<div class="tw"><table>
+<tr><th>Carta</th><th>Efecto</th></tr>
+<tr><td><strong>Figura (J, Q, K)</strong></td><td><strong>Herida:</strong> el objetivo paga con terreno (<a href="combate.html">§9</a>)</td></tr>
+<tr><td><strong>8, 9 o 10</strong></td><td><strong>Supresión por posición:</strong> en su próxima activación debe retroceder a oscuridad o bajar un nivel antes de poder atacar o interrumpir; si ya está en oscuridad y en nivel 0, pierde 1 PA de esa activación</td></tr>
+<tr><td><strong>2-7 o as</strong></td><td><strong>Fallo:</strong> ruido y polvo</td></tr>
+</table></div>
+<p>Con <strong>Puntería 1</strong>, el 7 también suprime. Con <strong>Puntería 2</strong>, el as también hiere. Cada carta se resuelve contra una unidad del elemento a elección de quien disparó, declarada al ponerla si hay varias; varias cartas sobre el mismo objetivo se resuelven una a una: dos figuras son dos heridas y dos retrocesos.</p>
+<p>La supresión ya no es una ficha: es posición. Quien retrocede a la oscuridad pierde línea de visión e interrupción, que era el trabajo del antiguo marcador.</p><h2>9. Cuerpo a cuerpo: el duelo de póker</h2><p>Entrar en un elemento/nivel ocupado por un enemigo traba a ambas unidades y consume el resto de la activación del atacante. Se resuelve un <strong>duelo</strong> inmediato:</p>
+<ol>
+<li><strong>Ventaja del defensor:</strong> el defensor <strong>roba una carta y descarta una</strong> antes del duelo: mejora su mano sin aumentarla. Si el atacante entra con <strong>cadena acrobática</strong> (impulso), se anulan ambas cosas: ni robo del defensor ni sustitución extra del atacante. Premia entrar con estilo contra posiciones fuertes.</li>
+<li>Cada jugador roba <strong>3 cartas</strong> de la baraja compartida, boca abajo.</li>
+<li>Cada uno puede <strong>sustituir</strong> cartas de su jugada por cartas de su mano. Sustituciones disponibles: 1 base + Duelo de la unidad + 1 por figura extra del grupo + 1 si llegó con cadena acrobática (salvo anulación del punto 1). Las sustituciones son simultáneas y secretas: revelad a la de tres.</li>
+<li>Se revelan las jugadas. Escala de póker de 3 cartas, de menor a mayor: <strong>carta alta &lt; pareja &lt; color &lt; escalera &lt; trío &lt; escalera de color</strong>. Desempate por la carta más alta; empate total, ambos retroceden.</li>
+<li>Consecuencias para el perdedor, según la diferencia de escalones:</li>
+</ol>
+<p>   - <strong>Misma categoría:</strong> retrocede a un elemento peor.</p>
+<p>   - <strong>Un escalón:</strong> retrocede y queda suprimido por posición (<a href="combate.html">§8</a>) en su próxima activación.</p>
+<p>   - <strong>Dos o más escalones:</strong> sufre una <strong>herida</strong>.</p>
+<ol>
+<li>El ganador puede quedarse o desplazarse gratis en línea recta al siguiente elemento en su nivel, sin revelar niebla con ese desplazamiento.</li>
+</ol>
+<p><strong>Rodear.</strong> Una unidad está rodeada si enemigos la traban desde dos elementos distintos, o si una unidad de 2+ figuras gastó 1 PA en Envolver al trabarse. La unidad rodeada <strong>no puede sustituir cartas</strong> en el duelo y <strong>no tiene retirada válida</strong>: sus heridas retiran figuras. Rodear es la forma de matar, y se lee en la mesa: salidas llenas, ocupadas o en niebla.</p>
+<p>Las cartas de la mano son el recurso que conecta todo: sirven para disparar, sustituir en duelos e interrumpir. Gastar la carta buena en una cosa te deja débil en la otra.</p>
+<h3>Pagar el daño con terreno</h3>
+<p>Cuando una unidad sufre una <strong>herida</strong> —por una carta de figura o por perder un duelo por dos o más escalones— no pierde una figura automáticamente: <strong>paga con movimiento</strong>.</p>
+<ul>
+<li>Retrocede en línea recta al siguiente elemento <strong>peor</strong> que el actual en algún sentido —más lejos del objetivo, en luz, o a menor nivel— o <strong>baja un nivel</strong> en su elemento. Su jugador elige entre las opciones válidas; el atacante no elige por él.</li>
+<li>La retirada puede ir hacia la niebla, revelando calle pelada o gastando reserva (<a href="ciudad.html">§3</a>).</li>
+<li>Si el retroceso cambia de elemento o de nivel, roba una carta: se ha dejado caer, ha rodado, ha cogido carrerilla para el contraataque.</li>
+<li>Cada herida adicional en la misma resolución obliga a otro retroceso. Dos heridas pueden echarte de un tejado a la calle y de la calle al callejón: el daño desaloja.</li>
+<li>Si no hay retirada válida —rodeada, acorralada contra un borde o contra la niebla sin reserva, salidas llenas u ocupadas por enemigos, o solo elementos «buenos»— o si el jugador prefiere aguantar la posición, la unidad <strong>pierde 1 figura</strong>. Una unidad múltiple puede elegir perder una figura en vez de retroceder. Al perder la última figura, queda fuera de combate y su jugador roba 1 carta de compensación, sin superar la mano máxima al inicio de la siguiente ronda.</li>
+</ul>
+<p>El terreno es tu segunda barra de vida. La partida se gana por objetivos y posición; las bajas llegan al final, cuando ya no queda terreno que ceder.</p>
+<h3>Interrupciones</h3>
+<p>Tras declararse una acción enemiga y antes de resolverla, un jugador puede descartar una carta de su mano para reaccionar con una unidad aliada que vea al que actúa —está en luz, Expuesto o en un elemento vecino— o que sea el objetivo de la acción:</p>
+<ul>
+<li><strong>Moverse</strong> en línea recta al siguiente elemento en su nivel (revelando si hace falta, con su reserva): cualquier carta.</li>
+<li><strong>Disparar</strong> al que actúa, si es un blanco válido: exige figura o as (J, Q, K, A).</li>
+<li>Interrumpir a una unidad <strong>a la luz</strong> exige descartar figura (J, Q, K) sea cual sea la reacción (<a href="turno.html">§7</a>).</li>
+</ul>
+<p>La unidad interrumpida queda <strong>Expuesta</strong> hasta el final de la ronda (<a href="turno.html">§7</a>). Máximo una interrupción por activación enemiga, y cada unidad puede reaccionar una vez por ronda. Reaccionar no consume la activación de la unidad si aún no se ha activado.</p></main>
+<div class="pager"><a href="turno.html">← Turno y movimiento</a><a href="bandas.html">Bandas y elementos →</a></div></body></html>

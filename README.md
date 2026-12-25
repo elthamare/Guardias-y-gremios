@@ -5,4 +5,16 @@ Wargame de escaramuzas nocturnas de Ithmn: la ciudad se revela según avanzas, e
 - **Manual v1.1 en web:** https://elthamare.github.io/Guardias-y-gremios/
 - **Manual en Markdown:** [manual.md](manual.md)
 
+## Páginas
+
+- [Inicio](index.html)
+- [Preparación y mesa](preparacion.html)
+- [La ciudad se revela](ciudad.html)
+- [Turno y movimiento](turno.html)
+- [Combate](combate.html)
+- [Bandas y elementos](bandas.html)
+- [Misiones y campaña](misiones.html)
+- [Ejemplo y simulación](ejemplo.html)
+- [Notas de versión](notas.html)
+
 Lo vamos evolucionando desde aquí.

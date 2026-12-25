@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparación y mesa — La Hora de los Faroles</title><style>
+:root{--bg:#14101f;--card:#1f1830;--txt:#f4ead5;--mut:#b8a888;--acc:#ffd23f;--acc2:#57e6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,serif;line-height:1.65}
+header.site{padding:1rem;text-align:center}header.site a{color:var(--acc);text-decoration:none;font-size:1.3rem;font-weight:bold}
+nav.top{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:0 1rem 1rem;max-width:1000px;margin:auto}
+nav.top a{color:var(--txt);text-decoration:none;background:var(--card);border:1px solid #3a2f55;border-radius:999px;padding:.35rem .8rem;font-size:.9rem}
+nav.top a.on{background:var(--acc);color:#14101f;font-weight:bold}
+main{max-width:860px;margin:auto;background:var(--card);border:1px solid #3a2f55;border-radius:12px;padding:1.5rem 2rem 2rem}
+@media(max-width:700px){main{padding:1rem;border-radius:0}}
+h1{color:var(--acc);text-align:center}h2{color:var(--acc);border-bottom:1px solid #3a2f55;padding-bottom:.3rem;margin-top:2rem}
+h3{color:var(--acc2)}a{color:var(--acc2)}blockquote{border-left:3px solid var(--acc);margin:1rem 0;padding:.5rem 1rem;color:var(--mut);background:#171126}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}th,td{border:1px solid #3a2f55;padding:.45rem .6rem;text-align:left}th{background:#171126;color:var(--acc)}
+code{background:#171126;padding:.1rem .3rem;border-radius:4px}hr{border-color:#3a2f55}
+figure{margin:1.2rem 0;text-align:center}figcaption{color:var(--mut);font-size:.9rem;margin-top:.4rem}
+svg{max-width:100%;height:auto;background:#171126;border:1px solid #3a2f55;border-radius:12px}
+.pager{display:flex;justify-content:space-between;gap:1rem;max-width:860px;margin:1rem auto 2.5rem;padding:0 .5rem}
+.pager a{background:var(--card);border:1px solid #3a2f55;border-radius:10px;padding:.6rem 1rem;color:var(--txt);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:#171126;border:1px solid #3a2f55;border-radius:12px;padding:1rem}.card a{font-size:1.05rem;font-weight:bold}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1rem 0}
+.stats span{background:#171126;border:1px solid var(--acc);border-radius:999px;padding:.35rem .9rem}
+</style></head><body>
+<header class="site"><a href="index.html">🏮 La Hora de los Faroles</a></header>
+<nav class="top"><a href="index.html">Inicio</a><a href="preparacion.html" class="on">Preparación y mesa</a><a href="ciudad.html">La ciudad se revela</a><a href="turno.html">Turno y movimiento</a><a href="combate.html">Combate</a><a href="bandas.html">Bandas y elementos</a><a href="misiones.html">Misiones y campaña</a><a href="ejemplo.html">Ejemplo y simulación</a><a href="notas.html">Notas de versión</a></nav><main><h1>Preparación y mesa</h1><figure><svg viewBox="0 0 800 320" role="img" aria-label="Esquema de movimiento">
+<rect x="60" y="190" width="180" height="100" fill="#2a2145"/><polygon points="54,190 150.0,156 246,190" fill="#3a2f55"/><rect x="330" y="150" width="180" height="140" fill="#2a2145"/><polygon points="324,150 420.0,116 516,150" fill="#4a3566"/><rect x="600" y="190" width="160" height="100" fill="#2a2145"/><polygon points="594,190 680.0,156 766,190" fill="#3a2f55"/>
+<circle cx="150" cy="174" r="8" fill="#f2c184"/><rect x="142" y="182" width="16" height="22" rx="5" fill="#57e6ff"/><circle cx="420" cy="134" r="8" fill="#f2c184"/><rect x="412" y="142" width="16" height="22" rx="5" fill="#ff8ce6"/>
+<path d="M175 175 L395 140" stroke="#ffd23f" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#ar)"/>
+<path d="M455 135 L660 175" stroke="#57e6ff" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#ar)"/>
+<path d="M420 150 L420 235" stroke="#f4ead5" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6Z" fill="#ffd23f"/></marker></defs>
+<text x="285" y="120" font-size="16" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">1 PA: línea recta al siguiente elemento</text>
+<text x="560" y="105" font-size="16" fill="#57e6ff" text-anchor="middle" font-family="Georgia,serif">cadena acrobática = robas carta</text>
+<text x="500" y="210" font-size="15" fill="#f4ead5" text-anchor="middle" font-family="Georgia,serif">1 PA: subir / bajar nivel</text>
+<text x="150" y="315" font-size="14" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif">nivel 1</text><text x="420" y="315" font-size="14" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif">nivel 2</text><text x="680" y="315" font-size="14" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif">nivel 1</text></svg><figcaption>Movimiento: línea recta entre elementos y cambio de nivel, 1 PA cada uno.</figcaption></figure><h2>1. Componentes y preparación</h2><p>Cada jugador necesita:</p>
+<ul>
+<li>Su <strong>banda</strong> de miniaturas (ver <a href="bandas.html">§11</a>), algunas en grupos de 2 o 3 figuras iguales.</li>
+<li>Su <strong>reserva de elementos</strong>: las piezas, losetas o cartas de escenografía que ha elegido llevar a la mesa (ver <a href="ciudad.html">§3</a> y <a href="bandas.html">§11</a>). La reserva es parte de su lista, como la banda.</li>
+<li>Dados de seis caras (d6), unos 6 por jugador.</li>
+</ul>
+<p>Comunes a la mesa:</p>
+<ul>
+<li>Una <strong>baraja de póker compartida</strong>.</li>
+<li>Sin fichas sobre las figuras: el disparo se resuelve con cartas (<a href="combate.html">§8</a>), Expuesto se recuerda girando la miniatura de espaldas y activada girando la peana 180°. Solo hacen falta, si se quiere, fichas de luz y de puntos de victoria.</li>
+<li>Miniaturas o fichas de farol para las fuentes de luz.</li>
+<li>Elementos pequeños sueltos: barriles, cajas, vallas y similares (ver <a href="preparacion.html">§2</a>).</li>
+</ul>
+<p>Ya no hacen falta fichas de apoyo ni cuadrícula impresa: desaparecen los puntos de apoyo marcados de la v1.</p><h2>2. La mesa: elementos, cuadrícula imaginada y niebla</h2><p>La <strong>cuadrícula es imaginada y no estricta</strong>: solo sirve de referencia para el tamaño estándar de un elemento (en mesa de 60 cm, un elemento ocupa más o menos una sexta parte del lado; en mesa de 90 cm, una octava). Los elementos se colocan libremente, sin encajar en casillas. Lo que manda no es la casilla, es el <strong>elemento</strong>.</p>
+<p>La mesa se divide en zonas:</p>
+<ul>
+<li><strong>Zona revelada:</strong> hay elementos colocados; se puede estar y moverse en ellos.</li>
+<li><strong>Zona de niebla:</strong> bloques claros definidos por la misión, sin elementos. No se puede estar en la niebla ni moverse por ella. Solo deja de ser niebla al revelarse (<a href="ciudad.html">§3</a>). La niebla <strong>bloquea la información, no el disparo</strong>: no sabes qué hay al otro lado, pero si un objetivo está iluminado, lo ves brillar en la niebla y puedes dispararle —con precio (<a href="combate.html">§8</a>)—.</li>
+</ul>
+<h3>Características de un elemento</h3>
+<p>Cada elemento se declara con <strong>cuatro datos y solo cuatro</strong> al colocarlo:</p>
+<ol>
+<li><strong>Huella:</strong> tamaño en elementos estándar (1×1, 2×1, 2×2…). Un elemento grande es un solo elemento: moverse dentro de él sigue las reglas de reposicionarse (<a href="turno.html">§6</a>).</li>
+<li><strong>Niveles:</strong> qué alturas tiene. <strong>0</strong> = suelo/calle, <strong>1</strong> = tejado bajo o balcón, <strong>2</strong> = tejado alto o torre. Un elemento puede tener varios (casa con balcón: 0, 1 y 2). Si tiene el nivel, se puede estar en él y subir o bajar a él; no se declaran escaleras ni puertas.</li>
+<li><strong>Cobertura:</strong> sí o no <strong>por nivel</strong>. Tejado con parapeto = cobertura; tejado pelado = no.</li>
+<li><strong>Luz:</strong> si un farol encendido lo ilumina, el elemento está <strong>iluminado</strong>; si no, en <strong>oscuridad</strong>. La luz es del elemento, no de la figura.</li>
+</ol>
+<p>Nada más: ni material, ni puertas, ni tipo de terreno. La <strong>calle vacía</strong> también es un elemento: nivel 0, sin cobertura, huella 1×1 salvo que se declare mayor.</p>
+<h3>Capacidad</h3>
+<p>Cada elemento admite un número máximo de unidades <strong>por nivel</strong>, igual a su huella en elementos estándar × 2:</p>
+<ul>
+<li>Elemento 1×1: <strong>2 unidades</strong> por nivel.</li>
+<li>Elemento 2×1: <strong>4 unidades</strong> por nivel.</li>
+<li>Calle 1×1: <strong>3 unidades</strong> (es abierta).</li>
+</ul>
+<p>Las unidades de varias figuras cuentan como <strong>una</strong> unidad. Si un elemento/nivel está lleno, no se puede entrar. El espacio es un recurso: bloquear una salida es una jugada, y rodear se lee en la mesa.</p>
+<h3>Elementos pequeños</h3>
+<p><strong>Barriles, cajas, vallas</strong> y similares —carreta, tenderete, escombros, pozo, farola suelta— son <strong>elementos menores</strong>: no son elementos de pleno derecho, son mobiliario que se coloca <strong>dentro de un elemento</strong> (normalmente en su nivel 0, o en una calle).</p>
+<ul>
+<li>Un elemento menor da <strong>cobertura a 1 unidad</strong> que se reposicione tras él en ese elemento y nivel. Esa unidad cuenta como en cobertura aunque el nivel no la tenga.</li>
+<li>No tiene niveles propios ni ocupa capacidad del elemento. Máximo <strong>2 elementos menores por elemento</strong>.</li>
+<li>Se coloca al revelar el elemento que lo contiene —puedes añadir 1 menor de tu reserva gratis al revelar— o con una acción de Interactuar en tu elemento si llevas menores en reserva.</li>
+<li><strong>Derribar:</strong> con Interactuar en su elemento, una unidad puede derribar un elemento menor (valla volcada, barriles rodando): se retira de la mesa. Las cajas y el pozo no se derriban.</li>
+<li><strong>Empujar:</strong> con 1 PA, una unidad en el elemento puede empujar un menor a otro punto del mismo elemento (o a un elemento vecino en nivel 0), cambiando a quién da cobertura. No se puede empujar un menor ocupado como cobertura por un enemigo sin trabarse con él.</li>
+<li><strong>Subirse:</strong> reposicionarse sobre cajas o barriles da cobertura alta sin ganar un nivel: cuentas en cobertura y puedes disparar por encima de menores y vallas, pero quedas en luz a efectos de disparo si el elemento está iluminado —se te ve de lejos—.</li>
+<li><strong>Prender fuego:</strong> con Interactuar, si hay un farol encendido en el elemento o uno vecino, un tenderete o unos escombros arden hasta el final de la ronda: el elemento cuenta como iluminado y todas las unidades en él quedan Expuestas. Al final de la ronda el menor se retira.</li>
+<li>Una <strong>farola suelta</strong> es un menor especial: es un farol (<a href="preparacion.html">§2</a>, luz) que se coloca dentro de un elemento y puede encenderse, apagarse o derribarse como cualquier menor.</li>
+</ul>
+<p>Los menores no rompen nada: no bloquean el movimiento en línea recta entre elementos, no cuentan para capacidad y solo dan cobertura a quien se pega a ellos. Son la forma barata de convertir una calle pelada en una posición.</p>
+<h3>Luz y faroles comunes</h3>
+<ul>
+<li>Un <strong>farol</strong> encendido ilumina su propio elemento y todos los elementos <strong>vecinos</strong> ya revelados —los que están razonablemente pegados a él, en cualquier dirección—. Si un elemento grande es vecino, queda iluminado entero.</li>
+<li><strong>Los faroles son comunes una vez puestos en mesa:</strong> la luz beneficia a quien esté en ella, sea quien sea, también si te iluminó el rival. El precio ya lo pagas siendo visible.</li>
+<li>Encender, apagar o romper un farol es una acción de Interactuar (<a href="turno.html">§6</a>) desde su elemento o uno vecino. La luz cambia al instante; las cartas de disparo ya puestas junto a un elemento se quedan (<a href="combate.html">§8</a>).</li>
+<li>Una unidad en elemento iluminado está <strong>en luz</strong>; en cualquier otro, <strong>en oscuridad</strong>. Solo se puede disparar a unidades en luz o Expuestas (<a href="turno.html">§7</a>, <a href="combate.html">§8</a>).</li>
+<li>Empezar la activación en luz permite <strong>repetir un dado de acción</strong> fallado: ves lo que haces. A cambio, eres un blanco.</li>
+</ul><h2>5. Preparación</h2><ol>
+<li>Elegid misión (<a href="misiones.html">§12</a>): define zonas de niebla, elementos iniciales ya colocados y dónde, y objetivos.</li>
+<li>Cada jugador elige banda, <strong>1 doctrina</strong> y su <strong>reserva de elementos</strong> dentro del marco de <a href="ciudad.html">§3</a> (o usa la reserva por defecto de <a href="bandas.html">§11</a>).</li>
+<li>Colocad los elementos iniciales de la misión. El resto queda en niebla.</li>
+<li>Despliegue: cada banda en su barrio, sin línea de visión con la rival. La letalidad llega al entrar en la luz, no en la primera activación.</li>
+<li>Barajad la baraja compartida. Cada jugador roba hasta su mano máxima: <strong>3 cartas</strong>, 4 si su líder está en pie.</li>
+<li>Se decide quién activa primero; en rondas siguientes, alterna.</li>
+</ol></main>
+<div class="pager"><a href="index.html">← Inicio</a><a href="ciudad.html">La ciudad se revela →</a></div></body></html>

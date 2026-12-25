@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La ciudad se revela — La Hora de los Faroles</title><style>
+:root{--bg:#14101f;--card:#1f1830;--txt:#f4ead5;--mut:#b8a888;--acc:#ffd23f;--acc2:#57e6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,serif;line-height:1.65}
+header.site{padding:1rem;text-align:center}header.site a{color:var(--acc);text-decoration:none;font-size:1.3rem;font-weight:bold}
+nav.top{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:0 1rem 1rem;max-width:1000px;margin:auto}
+nav.top a{color:var(--txt);text-decoration:none;background:var(--card);border:1px solid #3a2f55;border-radius:999px;padding:.35rem .8rem;font-size:.9rem}
+nav.top a.on{background:var(--acc);color:#14101f;font-weight:bold}
+main{max-width:860px;margin:auto;background:var(--card);border:1px solid #3a2f55;border-radius:12px;padding:1.5rem 2rem 2rem}
+@media(max-width:700px){main{padding:1rem;border-radius:0}}
+h1{color:var(--acc);text-align:center}h2{color:var(--acc);border-bottom:1px solid #3a2f55;padding-bottom:.3rem;margin-top:2rem}
+h3{color:var(--acc2)}a{color:var(--acc2)}blockquote{border-left:3px solid var(--acc);margin:1rem 0;padding:.5rem 1rem;color:var(--mut);background:#171126}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}th,td{border:1px solid #3a2f55;padding:.45rem .6rem;text-align:left}th{background:#171126;color:var(--acc)}
+code{background:#171126;padding:.1rem .3rem;border-radius:4px}hr{border-color:#3a2f55}
+figure{margin:1.2rem 0;text-align:center}figcaption{color:var(--mut);font-size:.9rem;margin-top:.4rem}
+svg{max-width:100%;height:auto;background:#171126;border:1px solid #3a2f55;border-radius:12px}
+.pager{display:flex;justify-content:space-between;gap:1rem;max-width:860px;margin:1rem auto 2.5rem;padding:0 .5rem}
+.pager a{background:var(--card);border:1px solid #3a2f55;border-radius:10px;padding:.6rem 1rem;color:var(--txt);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:#171126;border:1px solid #3a2f55;border-radius:12px;padding:1rem}.card a{font-size:1.05rem;font-weight:bold}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1rem 0}
+.stats span{background:#171126;border:1px solid var(--acc);border-radius:999px;padding:.35rem .9rem}
+</style></head><body>
+<header class="site"><a href="index.html">🏮 La Hora de los Faroles</a></header>
+<nav class="top"><a href="index.html">Inicio</a><a href="preparacion.html">Preparación y mesa</a><a href="ciudad.html" class="on">La ciudad se revela</a><a href="turno.html">Turno y movimiento</a><a href="combate.html">Combate</a><a href="bandas.html">Bandas y elementos</a><a href="misiones.html">Misiones y campaña</a><a href="ejemplo.html">Ejemplo y simulación</a><a href="notas.html">Notas de versión</a></nav><main><h1>La ciudad se revela</h1><figure><svg viewBox="0 0 800 320" role="img" aria-label="Esquema de revelar la ciudad">
+<rect x="50" y="190" width="170" height="100" fill="#2a2145"/><polygon points="44,190 135.0,156 226,190" fill="#3a2f55"/><g transform="translate(135,170) scale(1)"><circle r="26" fill="#ffd23f" opacity=".18"/><rect x="-7" y="-14" width="14" height="20" rx="3" fill="#ffd23f"/><rect x="-9" y="-18" width="18" height="5" fill="#8a5a2b"/><line x1="0" y1="6" x2="0" y2="34" stroke="#8a5a2b" stroke-width="4"/></g>
+<rect x="300" y="90" width="200" height="200" rx="14" fill="#241c3d" opacity=".85"/>
+<text x="400" y="175" font-size="26" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif" font-weight="bold">NIEBLA</text><text x="400" y="205" font-size="15" fill="#b8a888" text-anchor="middle" font-family="Georgia,serif">sin elemento</text>
+<rect x="590" y="180" width="160" height="110" fill="#2a2145"/><polygon points="584,180 670.0,146 756,180" fill="#4a3566"/><circle cx="670" cy="164" r="8" fill="#f2c184"/><rect x="662" y="172" width="16" height="22" rx="5" fill="#57e6ff"/>
+<path d="M235 200 L300 200" stroke="#ffd23f" stroke-width="4" stroke-dasharray="10 7"/>
+<path d="M500 200 L585 200" stroke="#57e6ff" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="400" y="60" font-size="17" fill="#ffd23f" text-anchor="middle" font-family="Georgia,serif">al avanzar colocas tú · al iluminar coloca el rival</text>
+<text x="135" y="315" font-size="15" fill="#f4ead5" text-anchor="middle" font-family="Georgia,serif">tu barrio</text><text x="670" y="315" font-size="15" fill="#f4ead5" text-anchor="middle" font-family="Georgia,serif">elemento revelado</text></svg><figcaption>La ciudad se revela: la niebla se convierte en elemento al avanzar o al iluminar.</figcaption></figure><h2>3. La ciudad se revela</h2><p>La mesa empieza casi vacía. La <strong>misión define cuántos elementos empiezan colocados y dónde</strong> —el objetivo central, una plaza, un puente, los barrios iniciales— y el resto es niebla en bloques claros. Cada banda despliega en su barrio: su elemento inicial y los de alrededor ya colocados según diga la misión.</p>
+<h3>La reserva es parte de tu lista</h3>
+<p>Cada banda <strong>elige qué elementos lleva a la mesa</strong>, igual que elige su doctrina. La reserva se construye con un marco sencillo:</p>
+<ul>
+<li><strong>10 puntos de reserva.</strong> Elemento 1×1 = 1 punto; elemento 2×1 o con nivel 2 = 2 puntos; farol = 1 punto; elemento menor = 0 puntos, máximo 4 menores.</li>
+<li>La lista de elementos disponibles es <strong>cerrada por banda</strong> (<a href="bandas.html">§11</a>): la Guardia trae elementos altos con cobertura y faroles; el Gremio, callejones, tejados bajos y recovecos. Cada banda tiene una <strong>reserva por defecto lista para jugar</strong>; personalizarla es cambiar elementos dentro del marco y de su lista.</li>
+<li>La reserva es <strong>visible</strong>: el rival ve qué traes, aunque no sepa dónde lo pondrás. Construir es un puzzle abierto.</li>
+</ul>
+<p>Cuando se te acaba la reserva, solo puedes revelar <strong>calle pelada</strong> (nivel 0, sin cobertura). Gestionar la reserva es gestionar el final de la partida: gastar tus mejores tejados pronto construye tu camino, pero también el del rival.</p>
+<p>Lo revelado es <strong>permanente y común</strong>: una vez colocado, el elemento es de la mesa, no de quien lo colocó. Construir un puente de tejados hacia el rival también es construirle su puente hacia ti.</p>
+<h3>Revelar al avanzar</h3>
+<p>Cuando una unidad quiere moverse hacia la niebla, el jugador que mueve <strong>elige un elemento de su reserva y lo coloca</strong> en esa zona, declarando huella, niveles y cobertura, y entra en él por el punto más cercano. El coste es el PA del movimiento; revelar no cuesta PA extra. Al revelar puedes añadir 1 elemento menor de tu reserva dentro del elemento, gratis.</p>
+<ul>
+<li>Tú construyes tu camino: si quieres tejados, pones tejados; si quieres calle, calle.</li>
+<li>El elemento debe caber sin solaparse con elementos ya revelados y debe quedar <strong>conectado</strong> con la zona revelada: la ciudad crece pegada a sí misma o no crece.</li>
+<li>Todo elemento revelado debe ser <strong>transitable</strong> y no puede bloquear por completo el paso a un elemento ya revelado.</li>
+</ul>
+<h3>Revelar al iluminar</h3>
+<p>Encender un farol revela la niebla vecina a los elementos que ilumina, pero <strong>los elementos los coloca el rival</strong>, eligiendo de su propia reserva (o calle pelada si no le queda o no quiere gastar). Iluminar da visión y ventaja de disparo, pero regala al otro el diseño de ese trozo de ciudad. Esa tensión es el corazón del juego: la Guardia quiere luz, pero cada luz construye la ciudad del Gremio. Apagar un farol no vuelve a ocultar nada: lo revelado es permanente.</p>
+<h3>Convergencia: objetivo central y amanecer</h3>
+<p>Para que nadie se encierre en su barrio:</p>
+<ul>
+<li>El <strong>objetivo transportable</strong> principal está en la <strong>niebla central</strong> según la misión: para ganarlo hay que construir camino hasta él.</li>
+<li><strong>Amanecer de golpe:</strong> la partida dura <strong>4 rondas de noche</strong> con revelado. Al final de la cuarta ronda amanece: <strong>se revela e ilumina todo</strong> lo que quede en niebla —los elementos los colocan los jugadores alternando, empezando por quien tenga menos puntos— y se juega una <strong>ronda final con todo iluminado</strong>. Ya no hay oscuridad donde esconderse: solo objetivos y duelos.</li>
+<li>La asimetría contra el tiempo es intencionada: el <strong>Gremio es fuerte en la oscuridad</strong> de las primeras rondas y quiere resolver pronto; la <strong>Guardia es fuerte a la luz</strong> y quiere aguantar hasta el amanecer, cuando su ventaja es total. Quien lleve el objetivo al amanecer tendrá que defenderlo a plena luz.</li>
+</ul>
+<h3>Retirada a la niebla</h3>
+<p>Al pagar daño retrocediendo (<a href="combate.html">§9</a>), una unidad puede retirarse hacia la niebla revelando <strong>calle pelada</strong>, o gastando un elemento de la reserva de su jugador si quiere otra cosa. Huir a la niebla cuesta reserva o te deja en calle abierta. A la inversa, colocar un elemento para dejar a un enemigo sin retirada válida —acorralado contra la niebla— es legítimo: la niebla también rodea.</p></main>
+<div class="pager"><a href="preparacion.html">← Preparación y mesa</a><a href="turno.html">Turno y movimiento →</a></div></body></html>

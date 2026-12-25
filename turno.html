@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turno y movimiento — La Hora de los Faroles</title><style>
+:root{--bg:#14101f;--card:#1f1830;--txt:#f4ead5;--mut:#b8a888;--acc:#ffd23f;--acc2:#57e6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,serif;line-height:1.65}
+header.site{padding:1rem;text-align:center}header.site a{color:var(--acc);text-decoration:none;font-size:1.3rem;font-weight:bold}
+nav.top{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:0 1rem 1rem;max-width:1000px;margin:auto}
+nav.top a{color:var(--txt);text-decoration:none;background:var(--card);border:1px solid #3a2f55;border-radius:999px;padding:.35rem .8rem;font-size:.9rem}
+nav.top a.on{background:var(--acc);color:#14101f;font-weight:bold}
+main{max-width:860px;margin:auto;background:var(--card);border:1px solid #3a2f55;border-radius:12px;padding:1.5rem 2rem 2rem}
+@media(max-width:700px){main{padding:1rem;border-radius:0}}
+h1{color:var(--acc);text-align:center}h2{color:var(--acc);border-bottom:1px solid #3a2f55;padding-bottom:.3rem;margin-top:2rem}
+h3{color:var(--acc2)}a{color:var(--acc2)}blockquote{border-left:3px solid var(--acc);margin:1rem 0;padding:.5rem 1rem;color:var(--mut);background:#171126}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}th,td{border:1px solid #3a2f55;padding:.45rem .6rem;text-align:left}th{background:#171126;color:var(--acc)}
+code{background:#171126;padding:.1rem .3rem;border-radius:4px}hr{border-color:#3a2f55}
+figure{margin:1.2rem 0;text-align:center}figcaption{color:var(--mut);font-size:.9rem;margin-top:.4rem}
+svg{max-width:100%;height:auto;background:#171126;border:1px solid #3a2f55;border-radius:12px}
+.pager{display:flex;justify-content:space-between;gap:1rem;max-width:860px;margin:1rem auto 2.5rem;padding:0 .5rem}
+.pager a{background:var(--card);border:1px solid #3a2f55;border-radius:10px;padding:.6rem 1rem;color:var(--txt);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:#171126;border:1px solid #3a2f55;border-radius:12px;padding:1rem}.card a{font-size:1.05rem;font-weight:bold}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1rem 0}
+.stats span{background:#171126;border:1px solid var(--acc);border-radius:999px;padding:.35rem .9rem}
+</style></head><body>
+<header class="site"><a href="index.html">🏮 La Hora de los Faroles</a></header>
+<nav class="top"><a href="index.html">Inicio</a><a href="preparacion.html">Preparación y mesa</a><a href="ciudad.html">La ciudad se revela</a><a href="turno.html" class="on">Turno y movimiento</a><a href="combate.html">Combate</a><a href="bandas.html">Bandas y elementos</a><a href="misiones.html">Misiones y campaña</a><a href="ejemplo.html">Ejemplo y simulación</a><a href="notas.html">Notas de versión</a></nav><main><h1>Turno y movimiento</h1><h2>4. Perfiles</h2><p>Cada unidad tiene cuatro valores y, a veces, rasgos. Cada valor hace una sola cosa:</p>
+<div class="tw"><table>
+<tr><th>Valor</th><th>Rango</th><th>Función</th></tr>
+<tr><td><strong>Impulso</strong></td><td>2-5</td><td>Máximo de dados de acción que puede tirar al activarse</td></tr>
+<tr><td><strong>Puntería</strong></td><td>0-2</td><td>Calidad del disparo por cartas (<a href="combate.html">§8</a>): 1 suprime también con 7; 2 además hiere también con as</td></tr>
+<tr><td><strong>Duelo</strong></td><td>0-2</td><td>Sustituciones extra en cuerpo a cuerpo</td></tr>
+<tr><td><strong>Figuras</strong></td><td>1-3</td><td>Figuras del grupo; cada herida sin retirada retira una</td></tr>
+</table></div>
+<p><strong>Rasgos</strong> frecuentes (reescritos en términos de elementos y niveles):</p>
+<ul>
+<li><em>Luz propia:</em> siempre en luz, siempre repite dado, siempre se le puede disparar.</li>
+<li><em>Trepadora:</em> su primer cambio de nivel de cada activación no cuesta PA.</li>
+<li><em>Sigilosa:</em> en luz cuenta como en oscuridad si no se ha movido esta ronda.</li>
+<li><em>Enciende/apaga luces a distancia:</em> Interactuar con un farol desde cualquier elemento iluminado o vecino a uno iluminado.</li>
+<li><em>Pesada:</em> no puede hacer cadena acrobática (<a href="turno.html">§6</a>).</li>
+</ul>
+<p>Las unidades de varias figuras van <strong>en grupo, peana con peana</strong>, ocupan el mismo elemento y nivel, y se activan como una sola unidad.</p>
+<p>El <strong>líder</strong> de cada banda no es un superhombre: mientras siga en pie, su jugador tiene la mano máxima de cartas +1 y, una vez por ronda, puede descartar una carta para que una unidad aliada repita un dado de acción.</p><h2>6. La ronda y la activación</h2><p>Una partida dura <strong>4 rondas de noche y 1 ronda final al amanecer</strong>, salvo que la misión diga otra cosa. Cada ronda:</p>
+<ol>
+<li><strong>Inicio de ronda.</strong> Cada jugador roba cartas hasta su mano máxima. El jugador con menos unidades en mesa roba 1 carta extra.</li>
+<li><strong>Activaciones alternas.</strong> Un jugador activa una unidad que aún no se haya activado esta ronda; luego el otro. Si a un jugador no le quedan unidades por activar, el otro sigue. Una vez por ronda, el jugador con menos unidades puede <strong>pasar</strong> su activación.</li>
+<li><strong>Final de ronda.</strong> Se revelan las cartas de disparo puestas junto a los elementos (<a href="combate.html">§8</a>), se puntúan los objetivos (<a href="misiones.html">§10</a>) y se barajan los descartes en la baraja.</li>
+<li><strong>Al final de la ronda 4: amanece</strong> (<a href="ciudad.html">§3</a>). Se revela e ilumina todo y se juega la ronda final.</li>
+</ol>
+<h3>Activar una unidad: la apuesta</h3>
+<p>Al activar una unidad, elige cuántos dados tirar, de 1 hasta su Impulso. Cada dado que iguala o supera el objetivo da <strong>1 punto de acción (PA)</strong>:</p>
+<div class="tw"><table>
+<tr><th>Dados</th><th>Objetivo</th><th>PA esperados</th></tr>
+<tr><td>1</td><td>2+</td><td>0,83</td></tr>
+<tr><td>2</td><td>3+</td><td>1,33</td></tr>
+<tr><td>3</td><td>4+</td><td>1,50</td></tr>
+<tr><td>4</td><td>5+</td><td>1,33</td></tr>
+<tr><td>5</td><td>6+</td><td>0,83</td></tr>
+</table></div>
+<p>Tirar el máximo no es lo óptimo: 3 dados es el punto dulce, 2 es la opción segura y 4-5 es apostar a un pico. Si empezaste en luz, repite un dado fallado. <strong>Mínimo 1 PA:</strong> si ningún dado tiene éxito, la unidad actúa con 1 PA pero queda <strong>Expuesta</strong> (<a href="turno.html">§7</a>) hasta su siguiente activación: ha hecho ruido y se ha perfilado.</p>
+<p>Los PA no gastados se pierden. Con cada PA puedes hacer una de estas acciones:</p>
+<ul>
+<li><strong>Reposicionarse:</strong> moverse a cualquier punto de tu elemento y nivel, incluida pegarse a un elemento menor para ganar su cobertura. No cuenta para la cadena acrobática.</li>
+<li><strong>Subir o bajar un nivel</strong> dentro de tu elemento.</li>
+<li><strong>Moverse en línea recta hasta el siguiente elemento</strong> en la dirección que elijas, en tu mismo nivel, entrando por el punto más cercano a ti. Sin girar esquinas: la línea debe ser razonablemente recta y el destino, el primer elemento en esa dirección. La diagonal no es un caso especial, es una dirección más. Si en esa dirección hay niebla, se revela al avanzar (<a href="ciudad.html">§3</a>): colocas el elemento y entras en él. Si el elemento/nivel está lleno, no puedes entrar.</li>
+<li><strong>Interactuar:</strong> coger o soltar un objetivo, encender o apagar un farol, colocar o derribar un elemento menor, accionar el mecanismo de la misión.</li>
+<li><strong>Envolver:</strong> una unidad de 2+ figuras que se traba con un enemigo puede gastar 1 PA para rodearlo (<a href="combate.html">§9</a>).</li>
+</ul>
+<p>No se puede atravesar un elemento/nivel ocupado por un enemigo sin combatir. Entrar en un elemento/nivel con un enemigo <strong>traba</strong> a ambas unidades y provoca un duelo inmediato (<a href="combate.html">§9</a>) que consume el resto de la activación del que entró, gane o pierda.</p>
+<h3>Cadena acrobática e impulso</h3>
+<p>Cambiar de elemento o de nivel es moverse de verdad; reposicionarse dentro no cuenta, para que no se farmee. Encadenar sobre elementos recién revelados por ti es tu ruta planeada; sobre los del rival, improvisación. Las líneas rectas se quiebran de elemento en elemento: esa es la cadena.</p>
+<ul>
+<li><strong>Cambiar de elemento o de nivel dos veces en la misma activación</strong> hace <strong>robar una carta</strong>: es la cadena acrobática. Robar puede superar la mano máxima hasta el final de la ronda.</li>
+<li>Entrar en cuerpo a cuerpo tras una cadena acrobática da una <strong>sustitución extra</strong> en el duelo: llegas con inercia (pero ver la ventaja del defensor en <a href="combate.html">§9</a>: ambas cosas pueden anularse).</li>
+<li>Entre movimiento y movimiento se puede disparar (<a href="combate.html">§8</a>). La secuencia clásica —bajar un nivel, cruzar en línea recta al tejado vecino, entrar trabándote, con dos disparos entre medias— cuesta 3 PA. Sacar 3+ PA ocurre como máximo el 12% de las veces: es el premio gordo de la apuesta, no la rutina.</li>
+</ul><h2>7. Expuesto: a la luz por beneficio, o marcado por interrupción</h2><p>Nadie se expone gratis. Hay dos vías, y conviven:</p>
+<h3>A la luz por beneficio</h3>
+<p>Si una unidad <strong>termina su activación en un elemento iluminado</strong>, queda <strong>a la luz</strong> hasta su siguiente activación:</p>
+<ul>
+<li><strong>Beneficio:</strong> repite un dado en su próxima apuesta y sus disparos <strong>ignoran la cobertura</strong> del objetivo.</li>
+<li><strong>Precio:</strong> se le puede disparar siempre, aunque luego pase a oscuridad o tenga cobertura, y las interrupciones contra ella cuestan más (ver abajo): está alerta, pero es un blanco.</li>
+</ul>
+<p>Estar a la luz es poder y peligro a la vez: es la decisión táctica central de la Guardia. Como los faroles son comunes, el beneficio lo recibe cualquiera que termine a la luz, también si te iluminó el rival: el precio ya lo pagas siendo visible.</p>
+<h3>Expuesto por interrupción o por fogonazo</h3>
+<p>Cuando una unidad es <strong>interrumpida</strong> (<a href="combate.html">§9</a>) queda <strong>Expuesta</strong> hasta el final de la ronda: se le puede disparar esté donde esté. La interrupción ya no solo frena: marca. Disparar a través de niebla también te deja Expuesto por el fogonazo (<a href="combate.html">§8</a>).</p>
+<p>Interrumpir a una unidad <strong>a la luz</strong> cuesta descartar una <strong>figura</strong> (J, Q o K), porque está alerta.</p></main>
+<div class="pager"><a href="ciudad.html">← La ciudad se revela</a><a href="combate.html">Combate →</a></div></body></html>

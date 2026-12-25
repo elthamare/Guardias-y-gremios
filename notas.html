@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notas de versión — La Hora de los Faroles</title><style>
+:root{--bg:#14101f;--card:#1f1830;--txt:#f4ead5;--mut:#b8a888;--acc:#ffd23f;--acc2:#57e6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,serif;line-height:1.65}
+header.site{padding:1rem;text-align:center}header.site a{color:var(--acc);text-decoration:none;font-size:1.3rem;font-weight:bold}
+nav.top{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:0 1rem 1rem;max-width:1000px;margin:auto}
+nav.top a{color:var(--txt);text-decoration:none;background:var(--card);border:1px solid #3a2f55;border-radius:999px;padding:.35rem .8rem;font-size:.9rem}
+nav.top a.on{background:var(--acc);color:#14101f;font-weight:bold}
+main{max-width:860px;margin:auto;background:var(--card);border:1px solid #3a2f55;border-radius:12px;padding:1.5rem 2rem 2rem}
+@media(max-width:700px){main{padding:1rem;border-radius:0}}
+h1{color:var(--acc);text-align:center}h2{color:var(--acc);border-bottom:1px solid #3a2f55;padding-bottom:.3rem;margin-top:2rem}
+h3{color:var(--acc2)}a{color:var(--acc2)}blockquote{border-left:3px solid var(--acc);margin:1rem 0;padding:.5rem 1rem;color:var(--mut);background:#171126}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}th,td{border:1px solid #3a2f55;padding:.45rem .6rem;text-align:left}th{background:#171126;color:var(--acc)}
+code{background:#171126;padding:.1rem .3rem;border-radius:4px}hr{border-color:#3a2f55}
+figure{margin:1.2rem 0;text-align:center}figcaption{color:var(--mut);font-size:.9rem;margin-top:.4rem}
+svg{max-width:100%;height:auto;background:#171126;border:1px solid #3a2f55;border-radius:12px}
+.pager{display:flex;justify-content:space-between;gap:1rem;max-width:860px;margin:1rem auto 2.5rem;padding:0 .5rem}
+.pager a{background:var(--card);border:1px solid #3a2f55;border-radius:10px;padding:.6rem 1rem;color:var(--txt);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:#171126;border:1px solid #3a2f55;border-radius:12px;padding:1rem}.card a{font-size:1.05rem;font-weight:bold}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1rem 0}
+.stats span{background:#171126;border:1px solid var(--acc);border-radius:999px;padding:.35rem .9rem}
+</style></head><body>
+<header class="site"><a href="index.html">🏮 La Hora de los Faroles</a></header>
+<nav class="top"><a href="index.html">Inicio</a><a href="preparacion.html">Preparación y mesa</a><a href="ciudad.html">La ciudad se revela</a><a href="turno.html">Turno y movimiento</a><a href="combate.html">Combate</a><a href="bandas.html">Bandas y elementos</a><a href="misiones.html">Misiones y campaña</a><a href="ejemplo.html">Ejemplo y simulación</a><a href="notas.html" class="on">Notas de versión</a></nav><main><h1>Notas de versión</h1><h2>Disclaimer</h2><blockquote>Integra el movimiento por elementos, «la ciudad se revela», el disparo por cartas sin marcadores sobre figuras y las decisiones de Ithmn del 25 de diciembre de 2026, validadas por simulación (ver <a href="ejemplo.html">§15</a>). Listo para lanzar y probar en mesa.</blockquote><h2>Cambios respecto a v1</h2><ul>
+<li><strong>Movimiento por elementos, cuadrícula imaginada</strong> y línea recta hasta el siguiente elemento; desaparecen los apoyos marcados.</li>
+<li><strong>La ciudad se revela:</strong> niebla por zonas, revelar al avanzar coloca quien mueve, revelar al iluminar coloca el rival, reserva visible elegida por banda (10 puntos, lista cerrada con reserva por defecto) y elementos iniciales de misión.</li>
+<li><strong>Elementos pequeños</strong> con interacción completa: cobertura, derribar, empujar, subirse y prender fuego.</li>
+<li><strong>Amanecer de golpe</strong> tras 4 rondas de noche y ronda final iluminada; faroles comunes.</li>
+<li><strong>Disparo por cartas, sin marcadores:</strong> figura hiere, 8-10 suprime por posición, resto falla; cobertura descarta una carta sin mirar por ronda y elemento; Puntería mueve los umbrales. Expuesto y activada se recuerdan por posición de la miniatura.</li>
+<li><strong>Duelo</strong> con ventaja sutil del defensor anulable por cadena acrobática; <strong>Expuesto</strong> en dos vías; campaña que crece en variedad, no en puntos.</li>
+<li>Se mantiene el núcleo v1: dados de riesgo, duelo de póker de 3 cartas con sustituciones, baraja compartida, interrupciones, daño pagado retrocediendo y rodear como forma de matar.</li>
+</ul>
+<hr>
+<p><em>Fin del manual v1.1. Listo para primera prueba en mesa; la hoja de referencia y el kit se rehacen con losetas de elemento a partir de esta versión.</em></p><p>Manual fuente en Markdown: <a href="manual.md">manual.md</a>.</p></main>
+<div class="pager"><a href="ejemplo.html">← Ejemplo y simulación</a><span></span></div></body></html>
