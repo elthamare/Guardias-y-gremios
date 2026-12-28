@@ -400,4 +400,4 @@ Antes de cerrar esta versión se simularon 40.000 partidas por estrategia de dis
 
 ---
 
-*Fin del manual v1.1. Listo para primera prueba en mesa. La [hoja de referencia v1.1](referencia-v1-1.pdf) ya está disponible ([imagen](referencia-v1-1.png)); el kit con losetas de elemento sigue pendiente.*
+*Fin del manual v1.1. Listo para primera prueba en mesa. La [hoja de referencia v1.1](referencia-v1-1.pdf) ([imagen](referencia-v1-1.png)) y el [kit de losetas de elemento v1.1](kit-losetas-v1-1.pdf) ([vista previa](kit-losetas-v1-1.png), 6 páginas A4 imprimibles al 100 %) ya están disponibles.*
